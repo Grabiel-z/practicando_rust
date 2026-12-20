@@ -1,0 +1,5 @@
+# Artefactos generados por Cargo
+/target/
+
+# Ejecutable compilado localmente
+/src/main
